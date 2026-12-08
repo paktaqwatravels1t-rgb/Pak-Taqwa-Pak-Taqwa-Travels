@@ -1,0 +1,8 @@
+{
+  "name": "Remix Pak Taqwa Deposits",
+  "description": "Multi-user bank deposit management system for Pak Taqwa Travels \u0026 Tours with role-based access, real-time sync, audit logging, and PDF/CSV exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
